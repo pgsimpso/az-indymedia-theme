@@ -9,7 +9,7 @@
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/az-indymedia-theme
+git clone https://github.com/pgsimpso/az-indymedia-theme
 cd az-indymedia-theme/exampleSite
 ```
 
@@ -26,14 +26,14 @@ hugo server --themesDir ../..
 
 ```bash
 cd your-hugo-site
-git submodule add https://github.com/yourusername/az-indymedia-theme themes/az-indymedia-theme
+git submodule add https://github.com/pgsimpso/az-indymedia-theme themes/az-indymedia-theme
 ```
 
 ### Option B: Manual Installation
 
 ```bash
 cd your-hugo-site/themes
-git clone https://github.com/yourusername/az-indymedia-theme
+git clone https://github.com/pgsimpso/az-indymedia-theme
 ```
 
 ## Configure Your Site

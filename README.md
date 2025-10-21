@@ -22,14 +22,14 @@ Add this to your site's `hugo.toml`:
 ```toml
 [module]
   [[module.imports]]
-    path = "github.com/yourusername/az-indymedia-theme"
+    path = "github.com/pgsimpso/az-indymedia-theme"
 ```
 
 ### As a Git Submodule
 
 ```bash
 cd your-hugo-site
-git submodule add https://github.com/yourusername/az-indymedia-theme themes/az-indymedia-theme
+git submodule add https://github.com/pgsimpso/az-indymedia-theme themes/az-indymedia-theme
 ```
 
 Then add to your `hugo.toml`:
@@ -44,7 +44,7 @@ Clone or download this repository into your Hugo site's `themes` directory:
 
 ```bash
 cd your-hugo-site/themes
-git clone https://github.com/yourusername/az-indymedia-theme
+git clone https://github.com/pgsimpso/az-indymedia-theme
 ```
 
 ## Configuration
