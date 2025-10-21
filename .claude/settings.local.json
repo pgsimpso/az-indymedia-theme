@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:web.archive.org)",
+      "WebFetch(domain:context7.com)",
+      "Bash(curl:*)",
+      "WebSearch",
+      "Bash(mkdir:*)",
+      "Bash(tree:*)",
+      "Bash(/home/phil/go/bin/hugo server:*)",
+      "WebFetch(domain:gohugo.io)",
+      "Bash(git init:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

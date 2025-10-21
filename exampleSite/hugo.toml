@@ -1,0 +1,133 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "Arizona Independent Media Center"
+theme = "az-indymedia-theme"
+
+# Enable HTML in markdown
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  # Site tagline displayed in header
+  tagline = "Indymedia is an outlet for the creation of radical, accurate, and passionate tellings of truth. Don't hate the media, become the media!"
+
+  # Publish section text
+  publishText = "Got something to report? Need to get out photos, audio, or video?"
+  publishURL = "/publish"
+
+  # Newswire links
+  newswireURL = "/news"
+  imagesURL = "/images"
+  videoURL = "/video"
+  audioURL = "/audio"
+  articlesURL = "/articles"
+
+  # Background analysis link
+  backgroundURL = "https://zcomm.org/"
+
+  # Search
+  searchURL = "/search"
+
+  # Features info
+  featuresInfoURL = "/about"
+
+  # Show IMC list in sidebar
+  showIMCList = true
+
+  # Hosting info (footer of sidebar)
+  hostingInfo = true
+  hostingTech = "sf-active"
+  hostingTechURL = "https://tech.sfimc.net/"
+  hostingProvider = "linefeed"
+  hostingProviderURL = "https://linefeed.org/"
+
+# Sidebar menu items
+[[menu.sidebar]]
+  name = "video project"
+  url = "/video"
+  weight = 1
+
+[[menu.sidebar]]
+  name = "links"
+  url = "/links"
+  weight = 2
+
+[[menu.sidebar]]
+  name = "about us"
+  url = "/about"
+  weight = 3
+
+# Example IMC regions (add as many as you like)
+[[params.imcRegions]]
+  name = "Projects"
+  [[params.imcRegions.sites]]
+    name = "print"
+    url = "https://print.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "radio"
+    url = "https://radio.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "video"
+    url = "https://video.indymedia.org/"
+
+[[params.imcRegions]]
+  name = "United States"
+  [[params.imcRegions.sites]]
+    name = "arizona"
+    url = "https://arizona.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "boston"
+    url = "https://boston.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "chicago"
+    url = "https://chicago.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "nyc"
+    url = "https://nyc.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "portland"
+    url = "https://portland.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "san francisco bay area"
+    url = "https://sf.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "seattle"
+    url = "https://seattle.indymedia.org/"
+
+[[params.imcRegions]]
+  name = "Canada"
+  [[params.imcRegions.sites]]
+    name = "montreal"
+    url = "https://montreal.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "ontario"
+    url = "https://ontario.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "vancouver"
+    url = "https://vancouver.indymedia.org/"
+
+[[params.imcRegions]]
+  name = "Europe"
+  [[params.imcRegions.sites]]
+    name = "germany"
+    url = "https://germany.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "italy"
+    url = "https://italy.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "united kingdom"
+    url = "https://www.indymedia.org.uk/"
+
+[[params.imcRegions]]
+  name = "Process"
+  [[params.imcRegions.sites]]
+    name = "discussion"
+    url = "https://global.indymedia.org/"
+  [[params.imcRegions.sites]]
+    name = "indymedia faq"
+    url = "https://docs.indymedia.org/view/Local/ImcFaq"
+  [[params.imcRegions.sites]]
+    name = "tech"
+    url = "https://tech.indymedia.org/"

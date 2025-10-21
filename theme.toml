@@ -1,0 +1,20 @@
+# theme.toml template for Arizona Indymedia theme
+
+name = "AZ Indymedia"
+license = "MIT"
+licenselink = "https://github.com/yourname/az-indymedia-theme/blob/main/LICENSE"
+description = "A Hugo theme based on the archived Arizona Independent Media Center website from 2003"
+homepage = "https://github.com/yourname/az-indymedia-theme"
+tags = ["blog", "news", "activist", "retro", "media"]
+features = ["responsive", "sidebar"]
+min_version = "0.112.0"
+
+[author]
+  name = "Your Name"
+  homepage = "https://github.com/yourname"
+
+# If porting an existing theme
+[original]
+  name = "Arizona Indymedia 2003"
+  homepage = "https://web.archive.org/web/20030605230529/http://www.arizona.indymedia.org/"
+  repo = ""

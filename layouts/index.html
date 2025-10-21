@@ -1,0 +1,67 @@
+{{ define "title" }}{{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+<div align="left"><b>FEATURE STORIES:</b> (<a href="{{ .Site.Params.featuresInfoURL | default "/about#features" }}">what's this?</a>)</div>
+<br>
+
+{{ $features := where .Site.RegularPages "Params.featured" "=" true }}
+{{ if $features }}
+    {{ range first 5 $features }}
+    <div id="{{ .File.UniqueID }}">
+        <table width="100%" border="0" cellpadding="2" class="feature-story">
+            <tr>
+                <td bgcolor="#770000" align="left" width="80%" class="feature-title">
+                    <font size="-1" color="white" face="Helvetica, Arial">
+                        <b>{{ .Title | upper }}</b>
+                    </font>
+                </td>
+                <td align="right" valign="top" bgcolor="#770000" width="20%" class="feature-date">
+                    <font size="-1" color="white" face="Helvetica, Arial">
+                        <b>{{ .Date.Format "Jan 2 2006" }}</b>
+                    </font>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="feature-content">
+                    {{ if .Params.summary }}
+                        {{ .Params.summary | safeHTML }}
+                    {{ else }}
+                        {{ .Content }}
+                    {{ end }}
+                    {{ if .Params.readmore }}
+                    <p><a href="{{ .Permalink }}">Read more...</a></p>
+                    {{ end }}
+                </td>
+            </tr>
+        </table>
+    </div>
+    {{ end }}
+{{ else }}
+    <!-- Display regular posts if no featured content -->
+    {{ range first 5 .Site.RegularPages }}
+    <div id="{{ .File.UniqueID }}">
+        <table width="100%" border="0" cellpadding="2" class="feature-story">
+            <tr>
+                <td bgcolor="#770000" align="left" width="80%" class="feature-title">
+                    <font size="-1" color="white" face="Helvetica, Arial">
+                        <b>{{ .Title | upper }}</b>
+                    </font>
+                </td>
+                <td align="right" valign="top" bgcolor="#770000" width="20%" class="feature-date">
+                    <font size="-1" color="white" face="Helvetica, Arial">
+                        <b>{{ .Date.Format "Jan 2 2006" }}</b>
+                    </font>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="feature-content">
+                    {{ .Summary }}
+                    <p><a href="{{ .Permalink }}">Read more...</a></p>
+                </td>
+            </tr>
+        </table>
+    </div>
+    {{ end }}
+{{ end }}
+
+{{ end }}

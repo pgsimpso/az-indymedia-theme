@@ -1,0 +1,295 @@
+/* AZ Indymedia Theme - Based on 2003 Arizona Independent Media Center */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    background-color: black;
+    line-height: 1.4;
+}
+
+/* Main Layout */
+.container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+/* Left Sidebar */
+.left-column {
+    width: 136px;
+    background-color: #003300;
+    color: white;
+    padding: 5px;
+    vertical-align: top;
+}
+
+.left-column a {
+    color: white;
+    text-decoration: none;
+}
+
+.left-column a:hover {
+    text-decoration: underline;
+}
+
+.left-column hr {
+    border: none;
+    border-top: 1px solid white;
+    margin: 10px 0;
+}
+
+/* Logo */
+.logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Search Form */
+.search-form {
+    font-size: 11px;
+}
+
+.search-form select,
+.search-form input[type="text"] {
+    width: 100%;
+    font-size: 11px;
+    margin: 2px 0;
+}
+
+.search-form input[type="submit"] {
+    width: 100%;
+    font-size: 11px;
+}
+
+/* Navigation Links */
+.nav-section {
+    margin: 10px 0;
+}
+
+.nav-section a {
+    display: block;
+    margin: 2px 0;
+}
+
+/* IMC Cities List */
+.cities-list {
+    font-size: 11px;
+}
+
+.cities-list b {
+    display: block;
+    margin: 8px 0 4px 0;
+}
+
+.cities-list a {
+    display: inline;
+    margin-right: 5px;
+}
+
+/* Center/Main Content Column */
+.center-column {
+    vertical-align: top;
+    padding: 5px 5px 5px 15px;
+}
+
+/* Header Area */
+.header-area {
+    text-align: right;
+}
+
+.coyote-logo {
+    max-width: 100%;
+    height: auto;
+}
+
+.site-tagline {
+    color: #777777;
+    font-size: 11px;
+    margin: 10px 0;
+}
+
+/* Feature Stories */
+.feature-story {
+    width: 100%;
+    margin-bottom: 20px;
+    border: 0;
+    padding: 2px;
+}
+
+.feature-header {
+    background-color: #770000;
+    color: white;
+    padding: 5px;
+}
+
+.feature-title {
+    font-weight: bold;
+    font-size: 11px;
+    width: 80%;
+    float: left;
+}
+
+.feature-date {
+    font-weight: bold;
+    font-size: 11px;
+    width: 20%;
+    float: right;
+    text-align: right;
+}
+
+.feature-content {
+    padding: 10px 5px;
+    clear: both;
+}
+
+.feature-content h1,
+.feature-content h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.feature-content p {
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.feature-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.feature-content img[align="right"] {
+    float: right;
+    margin: 0 0 10px 10px;
+}
+
+.feature-content img[align="left"] {
+    float: left;
+    margin: 0 10px 10px 0;
+}
+
+/* Links */
+a {
+    color: #66ccff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #9999ff;
+}
+
+/* Content Links in Feature Area */
+.feature-content a {
+    color: #66ccff;
+}
+
+/* Media Icons */
+.media-icon {
+    width: 12px;
+    height: 12px;
+    vertical-align: middle;
+    border: 0;
+}
+
+/* Horizontal Rules */
+hr {
+    border: none;
+    border-top: 1px solid white;
+    margin: 15px 0;
+}
+
+/* Forms */
+input, select, textarea {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* Small Text */
+small {
+    font-size: 11px;
+}
+
+/* Bold Text */
+b, strong {
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 100%;
+    }
+
+    .left-column {
+        width: 100%;
+        display: block;
+    }
+
+    .center-column {
+        width: 100%;
+        display: block;
+    }
+
+    table, tr, td {
+        display: block;
+        width: 100% !important;
+    }
+}
+
+/* Utility Classes */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Newswire Section */
+.newswire-header {
+    text-align: right;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.newswire-header a {
+    color: white;
+}
+
+/* Publish Section */
+.publish-section {
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+.publish-section a {
+    font-weight: bold;
+}
+
+/* Font Sizes */
+.font-large {
+    font-size: 15px;
+}
+
+.font-xlarge {
+    font-size: 17px;
+}
+
+.font-small {
+    font-size: 11px;
+}
