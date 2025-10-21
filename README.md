@@ -2,6 +2,10 @@
 
 A Hugo theme based on the archived Arizona Independent Media Center website from 2003. This theme recreates the classic Indymedia aesthetic with its distinctive color scheme, layout, and activist spirit.
 
+## Demo
+
+View the live example site at: **https://pgsimpso.github.io/az-indymedia-theme/**
+
 ## Features
 
 - Classic early 2000s Indymedia design
